@@ -10,6 +10,8 @@ public class FindDuplicateCharactersusingHashMap {
 	//	m : 2
 
 	    public static void findDuplicateCharacters(String str) {
+	    	
+	    	    
 	        HashMap<Character, Integer> hm = new HashMap<>();
 	        char[] char_arr = str.toCharArray();
 
@@ -23,18 +25,23 @@ public class FindDuplicateCharactersusingHashMap {
 
 	        System.out.println("Duplicate characters and their occurrences:");
 	        for (char c : hm.keySet()) {
-	            if (hm.get(c) > 1) {
+	            if (hm.get(c) >1) {
 	                System.out.println(c + " : " + hm.get(c));
 	            }
 	        }
 	    }
+	    
+	    
+	    
 
 	    public static void main(String[] args) {
+	    	
 	        String input = "programming";
 	        System.out.println("Input String: " + input);
 	        findDuplicateCharacters(input);
 	    }
-	}
+}
+
 
 
 

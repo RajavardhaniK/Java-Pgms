@@ -134,7 +134,7 @@ public class ReverseAString {
 		//reverseaString.usingLogic();
 		//reverseaString.usingCollections();
 		//reverseaString.CheckPalindrome();
-		reverseaString.usingAdvancedForLoop();
+		reverseaString.usingAdvancedForLoop_reverseByWord();
 	}
 
 
